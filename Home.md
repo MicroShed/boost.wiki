@@ -1,1 +1,21 @@
-Welcome to the boost wiki!
+# Test Shortcuts
+
+### To skip the integration tests:
+> mvn install -Dinvoker.skip=true
+
+### To run only some integration tests (e.g. one module):
+> mvn install -Dinvoker.test=test20*
+
+
+
+# Eclipse
+
+When importing the code into Eclipse, do it in two steps:
+
+1.  Import the top-level project
+> Import -> Maven (Existing Maven Projects)
+>> "Root Directory" => repo home (_project.basedir_)
+
+2.  Import the parent of the individual integration test projects
+> Import -> Maven (Existing Maven Projects)
+>> "Root Directory" => IT parent module home (_project.basedir_**/src/it**)
