@@ -1,11 +1,15 @@
-# Test Shortcuts
+# Running integration tests
+
+They can take minutes to run, so are disabled by default.
+
+### Basic execution
+> mvn install -Pit
 
 ### To skip the integration tests:
-> mvn install -Dinvoker.skip=true
+> mvn install -Pit -Dinvoker.skip=true
 
 ### To run only some integration tests (e.g. one module):
-> mvn install -Dinvoker.test=test20*
-
+> mvn install -Pit -Dinvoker.test=test20*
 
 
 # Eclipse
