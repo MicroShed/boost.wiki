@@ -2,7 +2,7 @@
 
 They can take minutes to run, so are disabled by default.
 
-### Basic execution
+### Basic execution:
 > mvn install
 
 ### To run with all integration tests:
