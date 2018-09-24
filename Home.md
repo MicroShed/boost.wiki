@@ -22,3 +22,11 @@ When importing the code into Eclipse, do it in two steps:
 2.  Import the parent of the individual integration test projects
 > Import -> Maven (Existing Maven Projects)
 >> "Root Directory" => IT parent module home (_project.basedir_**/src/it**)
+
+# Troubleshooting
+
+## ITs (and Boost package) runs slow on Windows 10
+
+Windows Defender can greatly slow down the unzip of a Liberty runtime performed in the **package** goal, currently from about 10s -> 80s.
+
+Solution:  Follow steps like [these](https://www.windowscentral.com/how-exclude-files-and-folders-windows-defender-antivirus-scans) to take a subdirectory and remove it from scanning. 
