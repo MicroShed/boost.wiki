@@ -11,6 +11,11 @@ They can take minutes to run, so are disabled by default.
 ### To run only some integration tests (e.g. one module):
 > mvn install -Pit -Dinvoker.test=test-jaxrs*
 
+### To run against a remote Docker engine: 
+> export DOCKER_HOST=tcp://myhost.com:2375; mvn install -Pit ...
+
+
+
 # Eclipse
 
 When importing the code into Eclipse, do it in two steps:
