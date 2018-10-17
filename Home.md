@@ -13,7 +13,7 @@ They can take minutes to run, so are disabled by default.
 
 ### To run with integration tests on a preset runtime:
 
-Use `runtime=ol` for `io.openliberty:openliberty runtime` or 'runtime=wlp` for `com.ibm.websphere.appserver.runtime:wlp-javaee7`. Set the runtime version using the `runtimeVersion` property. For example, to test on Open Liberty 18.0.0.3, use:
+Use `runtime=ol` for `io.openliberty:openliberty runtime` or `runtime=wlp` for `com.ibm.websphere.appserver.runtime:wlp-javaee7`. Set the runtime version using the `runtimeVersion` property. For example, to test on Open Liberty 18.0.0.3, use:
 
 > mvn install -Pit -Druntime=ol -DruntimeVersion=18.0.0.2
 
