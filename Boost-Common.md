@@ -1,1 +1,0 @@
-Development instructions for Boost Common
