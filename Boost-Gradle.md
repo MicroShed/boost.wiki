@@ -1,7 +1,14 @@
-## Running integration tests
+## Eclipse plugin for stepping through code in debugger, and using F3 and other source-aware search functions.
 
+Try the Groovy Eclipse plugin at:
 
-Scenarios
+https://github.com/groovy/groovy-eclipse
+
+## Running integration tests from the "top-level" directory
+
+Note the tests (so far) do the child build first and then go run tests against its output.  They don't actually run the tests in the child build.    We don't know a way to run the child build via GradleRunner w/o using the Gradle daemon.
+The child builds are launched using the GradleRunner API.
+
 
 * Run a single test
 
@@ -18,3 +25,13 @@ Scenarios
 * Force rerun of tests (that already succeeded)
 
     `./gradlew cleanTest build`
+
+
+### Running child builds directly 
+
+After running the tests, do something like `cd build/testBuilds/DockerBuildDockerizerClasspath20Test` and then run a regular Gradle build.
+
+
+* Debug a Force rerun of tests (that already succeeded)
+
+    `gradle build -Dorg.gradle.debug=true`
