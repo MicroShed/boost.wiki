@@ -1,6 +1,6 @@
-## Eclipse plugin for stepping through code in debugger, and using F3 and other source-aware search functions.
+## Groovy Eclipse plugin 
 
-Try the Groovy Eclipse plugin at:
+For stepping through code in debugger, and using F3 and other source-aware search functions, it's not a _Gradle_ plugin you need, but rather the _Groovy _Eclipse plugin at:
 
 https://github.com/groovy/groovy-eclipse
 
