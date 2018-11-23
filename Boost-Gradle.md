@@ -32,6 +32,6 @@ The child builds are launched using the GradleRunner API.
 After running the tests, do something like `cd build/testBuilds/DockerBuildDockerizerClasspath20Test` and then run a regular Gradle build.
 
 
-* Debug a Force rerun of tests (that already succeeded)
+* Debug with forced rerun of tests (that already succeeded)
 
-    `gradle build -Dorg.gradle.debug=true`
+    `gradle cleanTest build -Dorg.gradle.debug=true`
