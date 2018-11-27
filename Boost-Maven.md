@@ -1,5 +1,6 @@
 # Running integration tests
 
+## From top level build
 They can take minutes to run, so are disabled by default.
 
 ### Basic execution:
@@ -25,6 +26,25 @@ Set the `runtimeGroupId`, `runtimeArtifactId`, and `runtimeVersion` properties. 
 
 ### To run against a remote Docker engine: 
 > export DOCKER_HOST=tcp://myhost.com:2375; mvn install -Pit ...
+
+## From build project (cd target/it/test-xxxx)
+
+### NOTE: you may need to substitute for @pom.version@
+
+### Run tests
+
+ mvn install  -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
+
+### Debug the IT itself
+
+ mvn install  -Dmaven.failsafe.debug   -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
+
+### Debug one IT (here DockerBuildIT.java)
+
+ mvn install  -Dmaven.failsafe.debug   -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty -Dit.test=DockerBuildIT
+
+
+
 
 
 
