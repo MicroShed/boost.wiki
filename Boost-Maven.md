@@ -29,7 +29,9 @@ Set the `runtimeGroupId`, `runtimeArtifactId`, and `runtimeVersion` properties. 
 
 ## From build project (cd target/it/test-xxxx)
 
-### NOTE: you may need to substitute for @pom.version@
+### NOTE: 
+
+You may need to substitute in pom.xml for `<version>@pom.version@</version>` eg : `<version>0.1.2</version>`
 
 ### Run tests
 
