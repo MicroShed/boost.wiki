@@ -35,15 +35,19 @@ You may need to substitute in pom.xml for `<version>@pom.version@</version>` eg 
 
 ### Run tests
 
- mvn install  -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
+> mvn install  -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
 
 ### Debug the IT itself
 
- mvn install  -Dmaven.failsafe.debug   -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
+> mvn install  -Dmaven.failsafe.debug   -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
 
 ### Debug one IT (here DockerBuildIT.java)
 
- mvn install  -Dmaven.failsafe.debug   -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty -Dit.test=DockerBuildIT
+> mvn install  -Dmaven.failsafe.debug   -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty -Dit.test=DockerBuildIT
+
+### Debug the Maven build, not just the IT execution (of the child IT project)
+
+> mvnDebug install -DruntimeVersion=18.0.0.3 -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -Ddockerizer=liberty
 
 
 
