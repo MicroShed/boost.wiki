@@ -1,0 +1,102 @@
+Boost is an end-to-end packaging and dependency management plugin for Jakarta EE applications. To use Boost in your project, define the plugin and add the appropriate BOM and Booster dependencies to manage various Jakarta EE features. 
+
+## Defining the plugin
+
+### Maven
+
+Add the following to the `<plugins>` section of your project's pom.xml:
+```xml
+  <plugin>
+        <groupId>io.openliberty.boost</groupId>
+        <artifactId>boost-maven-plugin</artifactId>
+        <version>0.1.2</version>
+        <executions>
+          <execution>
+                <phase>package</phase>
+                <goals>
+                      <goal>package</goal>
+                </goals>
+          </execution>
+       </executions>
+  </plugin>
+```
+
+### Gradle
+
+Add the following to your build.gradle file:
+
+```groovy
+buildscript {
+    dependencies {
+        classpath 'io.openliberty.boost:boost-gradle-plugin:0.1.2-SNAPSHOT'
+    }
+}
+```
+
+## Execution goals
+
+* Package - packages your project into an executable jar file
+
+## Boost BOMs
+
+The Boost BOM defines which version of Jakarta EE is required. This will influence which EE features are loaded as compile and runtime dependencies. 
+
+* EE7-BOM
+
+Defining the EE7 BOM ensures that all EE features comply with the EE7 specification.
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>io.openliberty.boosters</groupId>
+            <artifactId>ee7-bom</artifactId>
+            <version>0.1.3-SNAPSHOT</version>
+	    <scope>import</scope>
+	    <type>pom</type>
+	 </dependency>
+    </dependencies>
+</dependencyManagement>
+```
+
+* EE8-BOM
+
+Defining the EE8 BOM ensures that all EE features comply with the EE8 specification.
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>io.openliberty.boosters</groupId>
+            <artifactId>ee8-bom</artifactId>
+            <version>0.1.3-SNAPSHOT</version>
+	    <scope>import</scope>
+	    <type>pom</type>
+	 </dependency>
+    </dependencies>
+</dependencyManagement>
+```
+
+## Boosters
+
+Boost provides a set of dependencies called boosters for various Jakarta EE features. These Boosters will automatically pull in the appropriate compile and runtime dependencies needed for that EE feature. Depending on which BOM is defined, Boost will choose the appropriate versions for each EE feature.
+
+* JAX-RS
+
+```xml
+<dependency>
+    <groupId>io.openliberty.boosters</groupId>
+    <artifactId>jaxrs</artifactId>
+</dependency>
+```
+
+* JDBC
+
+The JDBC Booster defaults to using a Derby database. If a user explicitly defines Apache Derby as a dependency, that version of Derby will be used. 
+
+```xml
+<dependency>
+    <groupId>io.openliberty.boosters</groupId>
+    <artifactId>jdbc</artifactId>
+</dependency>
+```
