@@ -41,7 +41,7 @@ buildscript {
 
 The Boost BOM defines which version of Jakarta EE is required. This will influence which EE features are loaded as compile and runtime dependencies. 
 
-* EE7-BOM
+### EE7-BOM
 
 Defining the EE7 BOM ensures that all EE features comply with the EE7 specification.
 
@@ -59,7 +59,7 @@ Defining the EE7 BOM ensures that all EE features comply with the EE7 specificat
 </dependencyManagement>
 ```
 
-* EE8-BOM
+### EE8-BOM
 
 Defining the EE8 BOM ensures that all EE features comply with the EE8 specification.
 
@@ -81,7 +81,7 @@ Defining the EE8 BOM ensures that all EE features comply with the EE8 specificat
 
 Boost provides a set of dependencies called boosters for various Jakarta EE features. These Boosters will automatically pull in the appropriate compile and runtime dependencies needed for that EE feature. Depending on which BOM is defined, Boost will choose the appropriate versions for each EE feature.
 
-* JAX-RS
+### JAX-RS
 
 ```xml
 <dependency>
@@ -90,7 +90,7 @@ Boost provides a set of dependencies called boosters for various Jakarta EE feat
 </dependency>
 ```
 
-* JDBC
+### JDBC
 
 The JDBC Booster defaults to using a Derby database. If a user explicitly defines Apache Derby as a dependency, that version of Derby will be used. 
 
