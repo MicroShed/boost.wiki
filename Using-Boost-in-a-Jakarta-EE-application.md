@@ -103,3 +103,10 @@ The JDBC Booster defaults to using a Derby database. A user can also explicitly 
 
 ## Boost Properties
 
+| Property | Description | Default value |
+| ---------| ----------- | ------------- |
+| boost.db.databaseName | | |
+| boost.db.portNumber | | |
+| boost.db.serverName | | |
+| boost.db.user | | |
+| boost.db.password | | |
