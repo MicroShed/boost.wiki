@@ -105,8 +105,8 @@ The JDBC Booster defaults to using a Derby database. A user can also explicitly 
 
 | Property | Description | Default value |
 | ---------| ----------- | ------------- |
-| boost.db.databaseName | | |
-| boost.db.portNumber | | |
-| boost.db.serverName | | |
-| boost.db.user | | |
-| boost.db.password | | |
+| boost.db.databaseName | Defines the name of the database to use for this application | |
+| boost.db.portNumber | Defines the port number of the database instance | |
+| boost.db.serverName | Defines the IP address or hostname of the database instance | |
+| boost.db.user | Defines the user name of the database instance | |
+| boost.db.password | Defines the password of the database instance| |
