@@ -92,7 +92,7 @@ Boost provides a set of dependencies called boosters for various Jakarta EE feat
 
 ### JDBC
 
-The JDBC Booster defaults to using a Derby database. If a user explicitly defines Apache Derby as a dependency, that version of Derby will be used. 
+The JDBC Booster defaults to using a Derby database. A user can also explicitly define Apache Derby or IBM DB2 as a dependency and that database will be used instead. 
 
 ```xml
 <dependency>
@@ -100,3 +100,6 @@ The JDBC Booster defaults to using a Derby database. If a user explicitly define
     <artifactId>jdbc</artifactId>
 </dependency>
 ```
+
+## Boost Properties
+
