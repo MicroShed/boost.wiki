@@ -29,6 +29,7 @@ The child builds are launched using the GradleRunner API.
 
 ### Running child builds directly 
 
+#### From the build output
 After running the tests, do something like `cd build/testBuilds/DockerBuildDockerizerClasspath20Test` and then run a regular Gradle build.
 
 
@@ -37,3 +38,8 @@ After running the tests, do something like `cd build/testBuilds/DockerBuildDocke
     `gradle cleanTest build -Dorg.gradle.debug=true`
 
 Connects to port **5005**.   You can use `-Dorg.gradle.debug=true` to debug other tasks too like **boostPackage**.
+
+#### From the src
+
+     cd src/test/resources/jaxrsTestApp
+     gradle -b testJaxrs21.gradle boostPackage  -PboostVersion=0.1.1-SNAPSHOT -PboosterVersion=0.1.3-SNAPSHOT    -PruntimeVersion=18.0.0.4 -PruntimeGroup=io.openliberty -PruntimeArtifactId=openliberty-runtime
