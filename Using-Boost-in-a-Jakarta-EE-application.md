@@ -92,7 +92,7 @@ Boost provides a set of dependencies called boosters for various Jakarta EE feat
 
 ### JDBC
 
-The JDBC Booster defaults to using a Derby database. A user can also explicitly define Apache Derby or IBM DB2 as a dependency and that database will be used instead. 
+The JDBC Booster defaults to using a Derby database. A user can also explicitly define Apache Derby, MySQL, or IBM DB2 as a dependency and that database will be used instead. 
 
 ```xml
 <dependency>
@@ -105,6 +105,9 @@ The JDBC Booster defaults to using a Derby database. A user can also explicitly 
 
 | Property | Description | Default value |
 | ---------| ----------- | ------------- |
+| boost.http.port | Sets the port for the application | Liberty: 9080 |
+| boost.http.securePort | Sets the secure port for the application | Liberty: 9443 |
+| boost.http.host | Sets the host for the application | Liberty: * |
 | boost.db.databaseName | Defines the name of the database to use for this application | Derby: DerbyDB <br>Other: --|
 | boost.db.portNumber | Defines the port number of the database instance | DB2: 50000 <br>Other: -- |
 | boost.db.serverName | Defines the IP address or hostname of the database instance | DB2: localhost <br>Other: --|
