@@ -4,9 +4,9 @@ The following table will detail the availability status of the set of Boost Tech
 
 | technology       | EE7  | EE8  | MP 1.4 | MP 2.0 | MP 2.1 |
 |------------------|------|------|--------|--------|--------|
-| CDI              | No   | Yes  | -      | Yes    | No     |
-| JAX-RS           | Yes  | Yes  | -      | -      | -      |
-| JSON-P           | No   | Yes  | -      | Yes    | No     |
+| CDI              | No   | Yes  | No     | Yes    | No     |
+| JAX-RS           | Yes  | Yes  | No     | No     | No     |
+| JSON-P           | No   | Yes  | No     | Yes    | No     |
 | JDBC             | Yes  | Yes  | -      | -      | -      |
 | JPA              | Yes  | Yes  | -      | -      | -      |
 | MP Health        | -    | -    | No     | Yes    | No     |
