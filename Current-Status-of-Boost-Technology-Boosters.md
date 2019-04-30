@@ -1,4 +1,4 @@
-Boost Technology Boosters are dependencies that abstract away the version and configuration details of various Java EE and Microprofile technologies. They can be incorporated into a project POM as you would normal dependencies. 
+Boost Technology Boosters are dependencies that abstract away the version and configuration details of various Java EE and Microprofile technologies. They can be incorporated into a project POM as you would normal dependencies (_with the caveat that you need to build the project locally at the moment_).
 
 The following table will detail the availability status of the set of Boost Technology Boosters currently in development.
 
