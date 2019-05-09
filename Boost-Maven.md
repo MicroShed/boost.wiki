@@ -29,6 +29,12 @@ Set the `runtimeGroupId`, `runtimeArtifactId`, and `runtimeVersion` properties. 
 
 ## From build project (cd target/it/test-xxxx)
 
+### Run tests
+
+> mvn install  -DboostRuntime=ol -Dboost.http.port=9000
+
+## THE REST IS OUTDATED
+
 ### NOTE: 
 
 You may need to substitute in pom.xml for `<version>@pom.version@</version>` eg : `<version>0.1.2</version>`
