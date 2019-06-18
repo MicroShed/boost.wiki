@@ -3,7 +3,8 @@
 
 | Runtime (group:artifact) | Description | Notes |
 | --------  | ----------- |--- |
-| boost.runtimes:tomee |  | |
+| boost.runtimes:wildfly | Wildfly |
+| boost.runtimes:tomee |  | TomEE |
 | boost.runtimes:openliberty| OpenLiberty | |
 | boost.runtimes:wlp | WebSphere Liberty  | |
 
@@ -11,4 +12,5 @@
 
 * Apache Derby
 * MySQL
+* DB2
 
