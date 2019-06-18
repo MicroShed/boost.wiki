@@ -1,4 +1,4 @@
-Boost is an end-to-end packaging and dependency management plugin for Jakarta EE applications. To use Boost in your project, define the plugin and add the appropriate BOM and Booster dependencies to manage various Jakarta EE features. 
+Boost is an end-to-end packaging and dependency management plugin for Jakarta EE applications. To use Boost in your project, define the plugin and add the appropriate BOM and Booster dependencies to manage various MicroProfile features. 
 
 ## Defining the plugin
 
@@ -7,7 +7,7 @@ Boost is an end-to-end packaging and dependency management plugin for Jakarta EE
 Add the following to the `<plugins>` section of your project's pom.xml:
 ```xml
   <plugin>
-        <groupId>io.openliberty.boost</groupId>
+        <groupId>boost</groupId>
         <artifactId>boost-maven-plugin</artifactId>
         <version>0.1.2</version>
         <executions>
@@ -28,7 +28,7 @@ Add the following to your build.gradle file:
 ```groovy
 buildscript {
     dependencies {
-        classpath 'io.openliberty.boost:boost-gradle-plugin:0.1.2-SNAPSHOT'
+        classpath 'boost:boost-gradle-plugin:0.1.2-SNAPSHOT'
     }
 }
 ```
@@ -39,7 +39,7 @@ buildscript {
 
 ## Boost BOMs
 
-The Boost BOM defines which version of Jakarta EE is required. This will influence which EE features are loaded as compile and runtime dependencies. 
+The Boost BOMs define which version of Jakarta EE or MicroProfile is required. This will influence which features are loaded as compile and runtime dependencies. 
 
 ### EE7-BOM
 
@@ -49,7 +49,7 @@ Defining the EE7 BOM ensures that all EE features comply with the EE7 specificat
 <dependencyManagement>
     <dependencies>
         <dependency>
-            <groupId>io.openliberty.boosters</groupId>
+            <groupId>boost.boosters</groupId>
             <artifactId>ee7-bom</artifactId>
             <version>0.1.3-SNAPSHOT</version>
 	    <scope>import</scope>
@@ -67,8 +67,26 @@ Defining the EE8 BOM ensures that all EE features comply with the EE8 specificat
 <dependencyManagement>
     <dependencies>
         <dependency>
-            <groupId>io.openliberty.boosters</groupId>
+            <groupId>boost.boosters</groupId>
             <artifactId>ee8-bom</artifactId>
+            <version>0.1.3-SNAPSHOT</version>
+	    <scope>import</scope>
+	    <type>pom</type>
+	 </dependency>
+    </dependencies>
+</dependencyManagement>
+```
+
+### MP20-BOM
+
+Defining the MP20 BOM ensures that all MicroProfile features comply with the 2.0 specification.
+
+```xml
+<dependencyManagement>
+    <dependencies>
+        <dependency>
+            <groupId>boost.boosters</groupId>
+            <artifactId>mp20-bom</artifactId>
             <version>0.1.3-SNAPSHOT</version>
 	    <scope>import</scope>
 	    <type>pom</type>
@@ -79,13 +97,13 @@ Defining the EE8 BOM ensures that all EE features comply with the EE8 specificat
 
 ## Boosters
 
-Boost provides a set of dependencies called boosters for various Jakarta EE features. These Boosters will automatically pull in the appropriate compile and runtime dependencies needed for that EE feature. Depending on which BOM is defined, Boost will choose the appropriate versions for each EE feature.
+Boost provides a set of dependencies called boosters for various Jakarta EE and MicroProfile features. These Boosters will automatically pull in the appropriate compile and runtime dependencies needed for that feature. Depending on which BOM is defined, Boost will choose the appropriate versions for each feature.
 
 ### JAX-RS
 
 ```xml
 <dependency>
-    <groupId>io.openliberty.boosters</groupId>
+    <groupId>boost.boosters</groupId>
     <artifactId>jaxrs</artifactId>
 </dependency>
 ```
@@ -96,20 +114,95 @@ The JDBC Booster defaults to using a Derby database. A user can also explicitly 
 
 ```xml
 <dependency>
-    <groupId>io.openliberty.boosters</groupId>
+    <groupId>boost.boosters</groupId>
     <artifactId>jdbc</artifactId>
 </dependency>
 ```
 
-## Boost Properties
+### CDI
 
-| Property | Description | Default value |
-| ---------| ----------- | ------------- |
-| boost.http.port | Sets the port for the application | Liberty: 9080 |
-| boost.http.securePort | Sets the secure port for the application | Liberty: 9443 |
-| boost.http.host | Sets the host for the application | Liberty: * |
-| boost.db.databaseName | Defines the name of the database to use for this application | Derby: DerbyDB <br>Other: --|
-| boost.db.portNumber | Defines the port number of the database instance | DB2: 50000 <br>Other: -- |
-| boost.db.serverName | Defines the IP address or hostname of the database instance | DB2: localhost <br>Other: --|
-| boost.db.user | Defines the user name of the database instance | -- |
-| boost.db.password | Defines the password of the database instance| -- |
+```xml
+<dependency>
+    <groupId>boost.boosters</groupId>
+    <artifactId>cdi</artifactId>
+</dependency>
+```
+
+### JPA
+
+```xml
+<dependency>
+    <groupId>boost.boosters</groupId>
+    <artifactId>jpa</artifactId>
+</dependency>
+```
+
+### JSONP
+
+```xml
+<dependency>
+    <groupId>boost.boosters</groupId>
+    <artifactId>jsonp</artifactId>
+</dependency>
+```
+
+### MP Health
+
+```xml
+<dependency>
+    <groupId>boost.boosters</groupId>
+    <artifactId>mpHealth</artifactId>
+</dependency>
+```
+
+### MP Config
+
+```xml
+<dependency>
+    <groupId>boost.boosters</groupId>
+    <artifactId>mpConfig</artifactId>
+</dependency>
+```
+
+### MP Rest Client
+
+```xml
+<dependency>
+    <groupId>boost.boosters</groupId>
+    <artifactId>mpRestClient</artifactId>
+</dependency>
+```
+## Runtimes
+
+Boost provides a set of runtimes that can be used to run your application. To use Boost, you must define one of the supported runtime dependencies. 
+
+### Open Liberty
+
+```xml
+<dependency>
+    <groupId>boost.runtimes</groupId>
+    <artifactId>openliberty</artifactId>
+</dependency>
+```
+
+### TomEE
+
+```xml
+<dependency>
+    <groupId>boost.runtimes</groupId>
+    <artifactId>tomee</artifactId>
+</dependency>
+```
+
+### Wildfly
+
+```xml
+<dependency>
+    <groupId>boost.runtimes</groupId>
+    <artifactId>wildfly</artifactId>
+</dependency>
+```
+
+## Properties
+
+For a list of supported properties, see the wiki page [Supported Boost Properties](https://github.com/OpenLiberty/boost/wiki/Supported-Boost-Properties)
