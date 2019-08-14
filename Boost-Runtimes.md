@@ -4,4 +4,4 @@ To create and add a Boost runtime, two interfaces must be implemented. The Boost
 
 The implementation details of these mechanisms are currently in development and refinement. 
 
-Currently, Boost supports Open Liberty, TomEE, and Wildfly. 
+Currently, Boost supports Open Liberty and TomEE.
