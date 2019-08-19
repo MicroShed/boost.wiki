@@ -194,14 +194,6 @@ Boost provides a set of runtimes that can be used to run your application. To us
 </dependency>
 ```
 
-### Wildfly
-
-```xml
-<dependency>
-    <groupId>boost.runtimes</groupId>
-    <artifactId>wildfly</artifactId>
-</dependency>
-```
 
 ## Properties
 
