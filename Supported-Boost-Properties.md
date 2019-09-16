@@ -3,10 +3,10 @@
 
 | Property | Description | Notes |
 | --------  | ----------- |--- |
-| boost.http.host | Host for app endpoint | |
-| boost.http.port | HTTP port for app endpoint | |
-| boost.http.securePort | HTTPS port for app endpoint | |
-| boost.db.url | URL for database instance | (Use this or *boost.db.databaseName*, not both)|
-| boost.db.user | Userid used for app connection to database | |
-| boost.db.password | Password used for app connection to database | |
-| boost.db.databaseName | Location of database instance | (Use this or *boost.db.url*, not both)|
+| boost_http_host | Host for app endpoint | |
+| boost_http_port | HTTP port for app endpoint | |
+| boost_http_securePort | HTTPS port for app endpoint | |
+| boost_db_url | URL for database instance | (Use this or *boost_db_databaseName*, not both)|
+| boost_db_user | Userid used for app connection to database | |
+| boost_db_password | Password used for app connection to database | |
+| boost_db_databaseName | Location of database instance | (Use this or *boost_db_url*, not both)|
