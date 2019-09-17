@@ -1,3 +1,7 @@
+# WARNING: Gradle plugin out-of-date.. not updated at 0.2 level.
+
+The remaining doc may be a good guide once gradle support is re-added in the future, so we leave it, with the above warning.
+
 ## Groovy Eclipse plugin 
 
 For stepping through code in debugger, and using F3 and other source-aware search functions, it's not a _Gradle_ plugin you need, but rather the _Groovy _Eclipse plugin at:
