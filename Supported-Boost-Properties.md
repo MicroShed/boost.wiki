@@ -10,3 +10,4 @@
 | boost_db_user | Userid used for app connection to database | |
 | boost_db_password | Password used for app connection to database | |
 | boost_db_databaseName | Location of database instance | (Use this or *boost_db_url*, not both)|
+| boost_db_* | "Catch all" for additional datasource properties (i.e. maxPoolSize) | |
