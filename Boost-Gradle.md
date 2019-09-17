@@ -46,4 +46,4 @@ Connects to port **5005**.   You can use `-Dorg.gradle.debug=true` to debug othe
 #### From the src
 
      cd src/test/resources/jaxrsTestApp
-     gradle -b testJaxrs21.gradle boostPackage  -PboostVersion=0.1.1-SNAPSHOT -PboosterVersion=0.1.3-SNAPSHOT    -PruntimeVersion=18.0.0.4 -PruntimeGroup=io.openliberty -PruntimeArtifactId=openliberty-runtime
+     gradle -b testJaxrs21.gradle boostPackage  -PboostVersion=0.1.1-SNAPSHOT -PboosterVersion=0.2.0    -PruntimeVersion=18.0.0.4 -PruntimeGroup=io.openliberty -PruntimeArtifactId=openliberty-runtime
