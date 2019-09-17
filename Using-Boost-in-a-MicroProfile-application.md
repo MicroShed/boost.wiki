@@ -96,7 +96,7 @@ Defining the MP20 BOM ensures that all MicroProfile features comply with the 2.0
 ```
 ### MP21-BOM
 
-Defining the 1 BOM ensures that all MicroProfile features comply with the 2.1 specification.
+Defining the MP21 BOM ensures that all MicroProfile features comply with the 2.1 specification.
 
 ```xml
 <dependencyManagement>
