@@ -9,20 +9,14 @@ They can take minutes to run, so are disabled by default.
 ### To run with all integration tests:
 > mvn install -Pit
 
-### To run only some integration tests (e.g. one module):
-> mvn install -Pit -Dinvoker.test=test-jaxrs*
-
 ### To run with integration tests on a preset runtime:
 
-Use `runtime=ol` for `io.openliberty:openliberty runtime` or `runtime=wlp` for `com.ibm.websphere.appserver.runtime:wlp-javaee7`. Set the runtime version using the `runtimeVersion` property. For example, to test on Open Liberty 18.0.0.3, use:
+Use `-DboostRuntime=ol` for `io.openliberty:openliberty runtime` or `-DboostRuntime=wlp` for `com.ibm.websphere.appserver.runtime:wlp-javaee7` or `-DboostRuntime=tomee` for `Apache TomEE`.
 
-> mvn install -Pit -DboostRuntime=ol -DruntimeVersion=18.0.0.2
+> mvn install -Pit -DboostRuntime=ol
 
-### To run with integration tests on a specific runtime:
-
-Set the `runtimeGroupId`, `runtimeArtifactId`, and `runtimeVersion` properties. For example, to test on Open Liberty 18.0.0.3, use:
-
-> mvn install -Pit -DruntimeGroupId=io.openliberty -DruntimeArtifactId=openliberty-runtime -DruntimeVersion=18.0.0.3
+### To run only some integration tests (e.g. one module):
+> mvn install -Pit -Dinvoker.test=test-jaxrs* -DboostRuntime=ol 
 
 ### To run against a remote Docker engine: 
 > export DOCKER_HOST=tcp://myhost.com:2375; mvn install -Pit ...
@@ -31,7 +25,7 @@ Set the `runtimeGroupId`, `runtimeArtifactId`, and `runtimeVersion` properties. 
 
 ### Run tests
 
-> mvn install  -DboostRuntime=ol -Dboost.http.port=9000
+> mvn install  -DboostRuntime=ol -Dboost_http_port=9000
 
 ## THE REST IS OUTDATED
 

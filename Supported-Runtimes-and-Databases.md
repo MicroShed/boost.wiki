@@ -13,4 +13,5 @@
 * Apache Derby
 * MySQL
 * DB2
+* Postgresql
 
