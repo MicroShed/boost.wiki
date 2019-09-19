@@ -3,10 +3,8 @@
 
 | Runtime (group:artifact) | Description | Notes |
 | --------  | ----------- |--- |
-| boost.runtimes:wildfly | Wildfly |
-| boost.runtimes:tomee | TomEE | |
-| boost.runtimes:openliberty| OpenLiberty | |
-| boost.runtimes:wlp | WebSphere Liberty  | |
+| org.microshed.boost.runtimes:tomee | TomEE | |
+| org.microshed.boost.runtimes:openliberty | Open Liberty  | |
 
 #### Databases
 
