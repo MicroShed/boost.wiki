@@ -1,1 +1,0 @@
-Instructions moved [here](https://github.com/OpenLiberty/boosted-microprofile-rest-client).
