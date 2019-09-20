@@ -1,7 +1,7 @@
 # Developing the Boost Maven Plugin
 
 ## Obtaining the Boost Source Code
-`git clone git@github.com:OpenLiberty/boost.git`
+`git clone git@github.com:MicroShed/boost.git`
 
 ## Building Boost
 
