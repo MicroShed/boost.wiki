@@ -1,6 +1,6 @@
-#### Developing the Boost Maven Plugin
+# Developing the Boost Maven Plugin
 
-### Building Boost
+## Building Boost
 
 You will need to build the `boost-common` project before building the `boost-maven` project. We provide some scripts below to simplify this process. 
 
