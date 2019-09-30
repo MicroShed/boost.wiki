@@ -1,6 +1,5 @@
 #### Boost Properties
 
-
 | Property | Description | Notes |
 | --------  | ----------- |--- |
 | boost_http_host | Host for app endpoint | |
@@ -11,4 +10,9 @@
 | boost_db_password | Password used for app connection to database | |
 | boost_db_databaseName | Location of database instance | (Use this or *boost_db_url*, not both)|
 | boost_db_* | Additional datasource properties (i.e. boost_db_maxPoolSize) | |
-| libertyRuntimeVersion | The version of liberty to be used. | Ex: `-DlibertyRuntimeVersion=19.0.0.9' This property is optional and if not specified the latest version will be used. | |
+
+#### Boost in Liberty
+
+These properties are different, they aren't going to appear in any form in the configuration of the Liberty server.
+
+| libertyRuntimeVersion | The version of liberty to be used. | Ex: `mvn package -DlibertyRuntimeVersion=19.0.0.9' This property is optional and if not specified the latest version will be used. | |
