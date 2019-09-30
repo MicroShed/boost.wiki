@@ -15,4 +15,6 @@
 
 These properties are different, they aren't going to appear in any form in the configuration of the Liberty server.
 
+| Property | Description | Notes |
+| --------  | ----------- |--- |
 | libertyRuntimeVersion | The version of liberty to be used. | Ex: `mvn package -DlibertyRuntimeVersion=19.0.0.9' This property is optional and if not specified the latest version will be used. | |
