@@ -8,4 +8,4 @@ For development resources for each of the Boost projects, please click the appro
 
 # Contact Us
 
-* Chat with the developers on [Gitter](https://gitter.im/OpenLiberty/boost).
+* Chat with the developers on [Gitter](https://gitter.im/MicroShed/boost).
