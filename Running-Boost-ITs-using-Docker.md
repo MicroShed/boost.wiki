@@ -2,7 +2,7 @@
 
 ## Docker Build Tests
 
-1. If you're not setting up SSL, youu might need to set:  "Expose daemon on tcp://localhost:2375 without TLS” (on Windows right-click icon then **Settings->General**).  Note this can be considered a security exposure.
+1. If you're not setting up SSL, you might need to set:  "Expose daemon on tcp://localhost:2375 without TLS” (on Windows right-click icon then **Settings->General**).  Note this can be considered a security exposure.
 
 ## Docker Registry Tests (Push/Pull) 
 
